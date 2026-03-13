@@ -25,4 +25,6 @@ int main()
 
     managerDone = true;
     managerThread.join();
+
+    kernelMemory.printRegistry();
 }
